@@ -16,11 +16,13 @@ Run the following once if you previously installed the formula. Keep your existi
 brew update
 brew trust --cask iamjoseph331/keyala/keyala-agent
 brew fetch --cask keyala-agent
-brew uninstall --formula keyala-agent
-brew install --cask keyala-agent
+brew unlink --formula keyala-agent
+brew install --cask keyala-agent && keyala-agent --version && brew uninstall --formula keyala-agent
 brew untrust --formula iamjoseph331/keyala/keyala-agent
 keyala-agent status
 ```
+
+If installation fails before the cask is linked, restore the old executable with `brew link --formula keyala-agent`.
 
 Upgrade with `brew upgrade --cask keyala-agent`. For staging pairing and client setup, see the
 [agent guide](https://github.com/iamjoseph331/Keyala/tree/dev/sdk/agent-mcp).
