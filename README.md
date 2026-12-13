@@ -1,7 +1,9 @@
 # Homebrew tap for Keyala
 
 ```bash
-brew install iamjoseph331/keyala/keyala-agent
+brew tap iamjoseph331/keyala
+brew trust --formula iamjoseph331/keyala/keyala-agent
+brew install keyala-agent
 ```
 
 `keyala-agent` lets Claude Code or Codex call AI vendors with your own key through Keyala; you approve every
